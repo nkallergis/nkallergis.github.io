@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nkallergis.weeklycooking",
+    "sha256_cert_fingerprints": ["1E:C3:22:32:40:89:2A:0F:06:5C:6F:CC:AF:97:9C:AE:DF:35:31:BB:14:97:E4:0D:1D:BB:E3:81:2F:6C:FB:0D"]
+  }
+}]
